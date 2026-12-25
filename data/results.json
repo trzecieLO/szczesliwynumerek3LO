@@ -1,48 +1,48 @@
 {
-  "weekStart": "2026-12-21",
-  "weekEnd": "2026-12-25",
-  "drawnAt": "2026-12-18T21:57:02+01:00",
+  "weekStart": "2026-12-28",
+  "weekEnd": "2027-01-01",
+  "drawnAt": "2026-12-25T22:51:08+01:00",
   "minNumber": 1,
   "maxNumber": 42,
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "day": "poniedziałek",
       "numbers": [
-        34,
+        26,
         28
       ]
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "day": "wtorek",
       "numbers": [
-        31,
+        3,
+        42
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "day": "środa",
+      "numbers": [
+        18,
+        30
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "day": "czwartek",
+      "numbers": [
+        1,
         10
       ]
     },
     {
-      "date": "2026-12-23",
-      "day": "środa",
-      "numbers": [
-        32,
-        27
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "day": "czwartek",
-      "numbers": [
-        23,
-        29
-      ]
-    },
-    {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "day": "piątek",
       "numbers": [
-        9,
-        41
+        35,
+        2
       ]
     }
   ]
